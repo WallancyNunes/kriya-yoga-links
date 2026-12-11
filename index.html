@@ -147,16 +147,16 @@
 
       /* ---------- Mestres ---------- */
       .mestres {
-        display: flex;
-        align-items: flex-end;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
         justify-content: center;
         gap: clamp(12px, 4vw, 22px);
         margin: 26px auto 6px;
         max-width: 440px;
       }
 
-      .mestre { margin: 0; flex: 1; }
-      .mestre.lahiri { flex: 1.22; }
+      .mestre { margin: 0; min-width: 0; }
 
       .mestre .retrato {
         overflow: hidden;
@@ -170,17 +170,16 @@
         background: #e9dcc0;
       }
 
+      .mestre .retrato { aspect-ratio: 4 / 5; }
+
       .mestre img {
         display: block;
         width: 100%;
-        height: clamp(168px, 46vw, 218px);
+        height: 100%;
         object-fit: cover;
       }
       .mestre.babaji img { object-position: 50% 12%; }
-      .mestre.lahiri img {
-        height: clamp(196px, 54vw, 252px);
-        object-position: 50% 30%;
-      }
+      .mestre.lahiri img { object-position: 50% 30%; }
 
       .mestre figcaption {
         font-family: "Jost", system-ui, sans-serif;
@@ -455,7 +454,7 @@
             </svg>
           </span>
           <span class="texto">
-            <span class="rotulo">E-book · checkout direto</span>
+            <span class="rotulo">E-book</span>
             <span class="titulo">230 Chaves de Lahiri Mahasaya</span>
             <span class="apoio">Guia prático para o praticante sincero</span>
           </span>
@@ -470,7 +469,7 @@
             </svg>
           </span>
           <span class="texto">
-            <span class="rotulo">E-book · checkout direto</span>
+            <span class="rotulo">E-book</span>
             <span class="titulo">Sri Lahiri Mahasaya</span>
             <span class="apoio">Sua vida, seus ensinamentos e a linhagem</span>
           </span>
