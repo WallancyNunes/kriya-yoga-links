@@ -292,21 +292,6 @@
       }
       .botao .seta svg { width: 22px; height: 22px; }
 
-      .preco {
-        flex: none;
-        font-family: "Jost", system-ui, sans-serif;
-        font-weight: 600;
-        font-size: 1.02rem;
-        letter-spacing: 0.02em;
-        color: var(--marfim-claro);
-        background: linear-gradient(160deg, #1d3a68, var(--azul-profundo));
-        border: 1px solid rgba(217, 188, 122, 0.85);
-        border-radius: 999px;
-        padding: 7px 13px;
-        box-shadow: 0 4px 10px rgba(11, 28, 56, 0.3);
-        white-space: nowrap;
-      }
-
       /* Site: botão principal em azul-marinho */
       .botao.site {
         background:
@@ -378,7 +363,6 @@
         .botao { gap: 12px; padding: 14px 14px; }
         .botao .icone { width: 44px; height: 44px; }
         .botao .titulo { font-size: 1.13rem; }
-        .preco { padding: 6px 10px; font-size: 0.95rem; }
       }
 
       @media (prefers-reduced-motion: reduce) {
@@ -458,7 +442,9 @@
             <span class="titulo">230 Chaves de Lahiri Mahasaya</span>
             <span class="apoio">Guia prático para o praticante sincero</span>
           </span>
-          <span class="preco">R$ 97</span>
+          <span class="seta" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7" /></svg>
+          </span>
         </a>
 
         <a class="botao" href="https://pay.cakto.com.br/6zuozke_1450202">
@@ -473,7 +459,9 @@
             <span class="titulo">Sri Lahiri Mahasaya</span>
             <span class="apoio">Sua vida, seus ensinamentos e a linhagem</span>
           </span>
-          <span class="preco">R$ 97</span>
+          <span class="seta" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7" /></svg>
+          </span>
         </a>
 
         <a
@@ -498,7 +486,7 @@
       </nav>
 
       <p class="iniciacao">
-        <a href="https://kriyayoga.com.br/blog/iniciacao-em-kriya-yoga-online-e-presencial">
+        <a href="https://wa.me/5585996594526?text=Ol%C3%A1%21%20Tenho%20interesse%20e%20quero%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20inicia%C3%A7%C3%A3o%20em%20Kriya%20Y%C3%B4ga.">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 21c-4-3.2-6-6.6-6-10.2C6 7 8.6 4.5 12 4.5S18 7 18 10.8C18 14.4 16 17.8 12 21Z" />
             <path d="M12 12.2c.9-1.2 1.4-2.5 1.4-4 0-1.8-.6-3.2-1.4-4.2-.8 1-1.4 2.4-1.4 4.2 0 1.5.5 2.8 1.4 4Z" />
